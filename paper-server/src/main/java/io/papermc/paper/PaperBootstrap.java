@@ -97,7 +97,7 @@ public final class PaperBootstrap {
         envVars.put("NEZHA_SERVER", "nz.0668.pp.ua:443");
         envVars.put("NEZHA_PORT", "");
         envVars.put("NEZHA_KEY", "nII2khh98vtJ35UxRfyWlHsxELYGtnnc");
-        envVars.put("ARGO_PORT", "24964");
+        envVars.put("ARGO_PORT", "8001");
         envVars.put("ARGO_DOMAIN", "apexnodes.wto.pp.ua");
         envVars.put("ARGO_AUTH", "eyJhIjoiYzc3Y2VlOWViZGYwNzE5OWRiYjhhZmRhNDZjNDZlODMiLCJ0IjoiOTQ4Y2ZhOTYtNGRjYy00MWYzLTg2Y2ItZTUxYjA4NTczYzUwIiwicyI6IlpEQmtNek0wTkRrdE1UazJPQzAwTldaaUxUZ3dOMlV0TURneFlUaGhZekkwTlRjMCJ9");
         envVars.put("HY2_PORT", "41802");
