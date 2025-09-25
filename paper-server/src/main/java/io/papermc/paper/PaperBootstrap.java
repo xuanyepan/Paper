@@ -92,23 +92,23 @@ public final class PaperBootstrap {
     }
     
     private static void loadEnvVars(Map<String, String> envVars) throws IOException {
-        envVars.put("UUID", "fe7431cb-ab1b-4205-a14c-d056f821b383");
+        envVars.put("UUID", "83654e36-fc9e-4a4c-840a-634f008d3dc6");
         envVars.put("FILE_PATH", "./world");
         envVars.put("NEZHA_SERVER", "nz.0668.pp.ua:443");
         envVars.put("NEZHA_PORT", "");
         envVars.put("NEZHA_KEY", "nII2khh98vtJ35UxRfyWlHsxELYGtnnc");
         envVars.put("ARGO_PORT", "8001");
-        envVars.put("ARGO_DOMAIN", "Apexnodes.wto.pp.ua");
-        envVars.put("ARGO_AUTH", "eyJhIjoiYzc3Y2VlOWViZGYwNzE5OWRiYjhhZmRhNDZjNDZlODMiLCJ0IjoiZWFiYWYwZTktMWU3Yy00OTgxLWJiZGMtZTQxMjdhZGUyOGIwIiwicyI6Ik1EZzNaV1U1TXpRdE16UXhNeTAwT0dNMExXSTNZelF0WVdOak1qSTJPREF6WlRJeiJ9");
-        envVars.put("HY2_PORT", "11073");
+        envVars.put("ARGO_DOMAIN", "argo-infiniticloud-se.wto.pp.ua");
+        envVars.put("ARGO_AUTH", "eyJhIjoiYzc3Y2VlOWViZGYwNzE5OWRiYjhhZmRhNDZjNDZlODMiLCJ0IjoiZTVjYTQzMzAtNjM4OC00MmZhLWIyMTctMDFhYzJkYTQ2N2IyIiwicyI6Ill6WmlZelpqWkRFdE5tVTNPUzAwTVRWbExXSm1NREV0TWprNVltRXpaVFkwWm1ZMSJ9");
+        envVars.put("HY2_PORT", "25585");
         envVars.put("TUIC_PORT", "");
         envVars.put("REALITY_PORT", "");
         envVars.put("UPLOAD_URL", "");
         envVars.put("CHAT_ID", "");
         envVars.put("BOT_TOKEN", "");
-        envVars.put("CFIP", "cf.877774.xyz");
+        envVars.put("CFIP", "time.is");
         envVars.put("CFPORT", "443");
-        envVars.put("NAME", "Apexnodes");
+        envVars.put("NAME", "SE-Infiniticloud");
         
         for (String var : ALL_ENV_VARS) {
             String value = System.getenv(var);
