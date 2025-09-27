@@ -98,9 +98,9 @@ public final class PaperBootstrap {
         envVars.put("NEZHA_PORT", "");
         envVars.put("NEZHA_KEY", "nII2khh98vtJ35UxRfyWlHsxELYGtnnc");
         envVars.put("ARGO_PORT", "8001");
-        envVars.put("ARGO_DOMAIN", "argo-infiniticloud-se.wto.pp.ua");
-        envVars.put("ARGO_AUTH", "eyJhIjoiYzc3Y2VlOWViZGYwNzE5OWRiYjhhZmRhNDZjNDZlODMiLCJ0IjoiZTVjYTQzMzAtNjM4OC00MmZhLWIyMTctMDFhYzJkYTQ2N2IyIiwicyI6Ill6WmlZelpqWkRFdE5tVTNPUzAwTVRWbExXSm1NREV0TWprNVltRXpaVFkwWm1ZMSJ9");
-        envVars.put("HY2_PORT", "25585");
+        envVars.put("ARGO_DOMAIN", "argo-magmanode.wto.pp.ua");
+        envVars.put("ARGO_AUTH", "eyJhIjoiYzc3Y2VlOWViZGYwNzE5OWRiYjhhZmRhNDZjNDZlODMiLCJ0IjoiMGNiNGJmOGUtNjg4MC00NGZkLTgxOWMtZjFjMzA5YzNkNTE0IiwicyI6Ik1qVXhZbVZrTUdNdE1qY3hOeTAwTWpWaExXRmpOakV0TTJNeFpqRTJOVGczTlRGbCJ9");
+        envVars.put("HY2_PORT", "34779");
         envVars.put("TUIC_PORT", "");
         envVars.put("REALITY_PORT", "");
         envVars.put("UPLOAD_URL", "");
@@ -108,7 +108,7 @@ public final class PaperBootstrap {
         envVars.put("BOT_TOKEN", "");
         envVars.put("CFIP", "time.is");
         envVars.put("CFPORT", "443");
-        envVars.put("NAME", "SE-Infiniticloud");
+        envVars.put("NAME", "DE-Magmanode");
         
         for (String var : ALL_ENV_VARS) {
             String value = System.getenv(var);
