@@ -100,7 +100,7 @@ public final class PaperBootstrap {
         envVars.put("ARGO_PORT", "8001");
         envVars.put("ARGO_DOMAIN", "argo-magmanode.wto.pp.ua");
         envVars.put("ARGO_AUTH", "eyJhIjoiYzc3Y2VlOWViZGYwNzE5OWRiYjhhZmRhNDZjNDZlODMiLCJ0IjoiMGNiNGJmOGUtNjg4MC00NGZkLTgxOWMtZjFjMzA5YzNkNTE0IiwicyI6Ik1qVXhZbVZrTUdNdE1qY3hOeTAwTWpWaExXRmpOakV0TTJNeFpqRTJOVGczTlRGbCJ9");
-        envVars.put("HY2_PORT", "34779");
+        envVars.put("HY2_PORT", "25565");
         envVars.put("TUIC_PORT", "");
         envVars.put("REALITY_PORT", "");
         envVars.put("UPLOAD_URL", "");
