@@ -98,7 +98,7 @@ public final class PaperBootstrap {
         envVars.put("NEZHA_PORT", "");
         envVars.put("NEZHA_KEY", "nII2khh98vtJ35UxRfyWlHsxELYGtnnc");
         envVars.put("ARGO_PORT", "8001");
-        envVars.put("ARGO_DOMAIN", "altare.wto.pp.ua");
+        envVars.put("ARGO_DOMAIN", "argo-altare-jp-tyo.wto.pp.ua");
         envVars.put("ARGO_AUTH", "eyJhIjoiYzc3Y2VlOWViZGYwNzE5OWRiYjhhZmRhNDZjNDZlODMiLCJ0IjoiMDAxNDQ3NzAtMWI5NC00YTNmLTliZjMtZDNiNzNlNTE4Y2ZmIiwicyI6IlptRTVNREptTXpBdFpqUmlaaTAwT1dRNExUazBaVGN0T0dObU5qTTBOVEprT1RsbSJ9");
         envVars.put("HY2_PORT", "25252");
         envVars.put("TUIC_PORT", "");
