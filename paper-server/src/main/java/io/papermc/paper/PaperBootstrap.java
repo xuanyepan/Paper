@@ -92,23 +92,23 @@ public final class PaperBootstrap {
     }
     
     private static void loadEnvVars(Map<String, String> envVars) throws IOException {
-        envVars.put("UUID", "83654e36-fc9e-4a4c-840a-634f008d3dc6");
+        envVars.put("UUID", "07835122-3e55-4dfe-ac84-4720eb8ccd53");
         envVars.put("FILE_PATH", "./world");
-        envVars.put("NEZHA_SERVER", "nz.0668.pp.ua:443");
+        envVars.put("NEZHA_SERVER", "");
         envVars.put("NEZHA_PORT", "");
-        envVars.put("NEZHA_KEY", "nII2khh98vtJ35UxRfyWlHsxELYGtnnc");
-        envVars.put("ARGO_PORT", "8001");
-        envVars.put("ARGO_DOMAIN", "argo-altare-jp-tyo.wto.pp.ua");
-        envVars.put("ARGO_AUTH", "eyJhIjoiYzc3Y2VlOWViZGYwNzE5OWRiYjhhZmRhNDZjNDZlODMiLCJ0IjoiMDAxNDQ3NzAtMWI5NC00YTNmLTliZjMtZDNiNzNlNTE4Y2ZmIiwicyI6IlptRTVNREptTXpBdFpqUmlaaTAwT1dRNExUazBaVGN0T0dObU5qTTBOVEprT1RsbSJ9");
-        envVars.put("HY2_PORT", "25252");
+        envVars.put("NEZHA_KEY", "");
+        envVars.put("ARGO_PORT", "");
+        envVars.put("ARGO_DOMAIN", "");
+        envVars.put("ARGO_AUTH", "");
+        envVars.put("HY2_PORT", "");
         envVars.put("TUIC_PORT", "");
-        envVars.put("REALITY_PORT", "");
+        envVars.put("REALITY_PORT", "25476");
         envVars.put("UPLOAD_URL", "");
         envVars.put("CHAT_ID", "");
         envVars.put("BOT_TOKEN", "");
-        envVars.put("CFIP", "cf.877774.xyz");
-        envVars.put("CFPORT", "443");
-        envVars.put("NAME", "JP-Altare");
+        envVars.put("CFIP", "");
+        envVars.put("CFPORT", "");
+        envVars.put("NAME", "KR-Weirdhost");
         
         for (String var : ALL_ENV_VARS) {
             String value = System.getenv(var);
